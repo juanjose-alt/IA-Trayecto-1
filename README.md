@@ -6,18 +6,18 @@ Repositorio donde documento el desarrollo, prácticas y proyectos correspondient
 
 
 ├── IA (Trayecto 1)/
-│   ├── semana-1/
-│   ├── semana-2/
-│   ├── semana-3/
-│   └── Web-Shop-IA-Tailwind-/
+    ├── semana-1/
+    ├── semana-2/
+    ├── semana-3/
+    └── Web-Shop-IA-Tailwind-/
 
 
 ├── IA (Trayecto 2)/
-│   ├── Semana 1/
-│   │   └── asistente-del-clan-html/
-│   └── Semana 2/
-│       └── pagina-desplegada
-└── README.md
+    ├── Semana 1/
+        └── asistente-del-clan-html/
+    └── Semana 2/
+        └── pagina-desplegada
+    └── README.md
 
 
 ## Contenido por trayecto
